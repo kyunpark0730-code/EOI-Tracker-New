@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-03T20:59:35.962732+00:00",
+  "generated_at": "2026-12-04T10:38:42.183928+00:00",
   "today_kst": "2026-12-04",
   "sources": [
-    "World Bank 633건",
+    "World Bank 592건",
     "한국건설엔지니어링협회 0건",
     "ADB 0건",
     "나라장터(G2B) 0건",
@@ -18,15 +18,15 @@
     },
     "한국건설엔지니어링협회": {
       "last_success": "2026-09-25",
-      "consecutive_failures": 69
+      "consecutive_failures": 70
     },
     "ADB": {
       "last_success": "알 수 없음",
-      "consecutive_failures": 231
+      "consecutive_failures": 232
     },
     "나라장터(G2B)": {
       "last_success": "2026-11-25",
-      "consecutive_failures": 8
+      "consecutive_failures": 9
     },
     "해외건설협회(ICAK)": {
       "last_success": "2026-12-04",
@@ -45,7 +45,7 @@
       "consecutive_failures": 0
     }
   },
-  "count": 107,
+  "count": 98,
   "new_today_count": 6,
   "notices": [
     {
@@ -844,69 +844,6 @@
       "first_seen": "2026-11-21"
     },
     {
-      "id": "wb-OP00482301",
-      "notice_type": "Request for Expression of Interest",
-      "notice_date": "18-Nov-2026",
-      "submission_date": "2026-12-03T00:00:00Z",
-      "country": "Madagascar",
-      "project_id": "P515164",
-      "project_name": "Accelerating Sustainable and Clean Energy Access Transformation Madagascar",
-      "bid_reference_no": "MG-PMU-577450-CS-INDV",
-      "bid_description": "Agent Vérificateur Indépendant - cuisson propre et connexions ERD",
-      "procurement_method": "Quality Based Selection",
-      "procurement_group": "CS",
-      "summary": "MINISTERE DE L&rsquo;ENERGIE ET DES HYDROCARBURES -------------------------------- PROJECT ACCELERATING SUSTAINABLE CLEAN ENERGY ACCESS TRANSFORMATION ----------------------------- UNITE DE GESTION DU PROJET ASCENT ----------------------------------------- APPEL A MANIFESTATION D&rsquo;INTERET POUR LES SERVICES DE CONSULTANT : RECRUTEMENT D&#39;UNE AGENCE DE V&Eacute;RIFICATION IND&Eacute;PENDANTE (AVI N&deg;3) V&eacute;rification ERD/FNED et Cuisson Propre &mdash; DLI 7, 8 et 9 Le Gouvernement ",
-      "source": "World Bank",
-      "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00482301",
-      "_source_label": "World Bank",
-      "notice_type_normalized": "관심표명(EOI)",
-      "consortium_signal": false,
-      "traffic_survey_signal": false,
-      "first_seen": "2026-11-20"
-    },
-    {
-      "id": "wb-OP00482395",
-      "notice_type": "Request for Expression of Interest",
-      "notice_date": "18-Nov-2026",
-      "submission_date": "2026-12-03T00:00:00Z",
-      "country": "Congo, Democratic Republic of",
-      "project_id": "P178389",
-      "project_name": "Water Supply and Sanitation Access Program (PASEA) Project",
-      "bid_reference_no": "ZR-CEP-O-569535-CS-CQS",
-      "bid_description": "Elaboration de l'Etude d'impact Environnemental et Social (EIES) et Plan d'actions de Réinstallation (PAR) pour les systèmes d'alimentation en eau potable (AEP) des secteurs de Mudiba, Movo Nkatshia et Kalonji Sud au Kasaï oriental",
-      "procurement_method": "Consultant Qualification  Selection",
-      "procurement_group": "CS",
-      "summary": "Programme d&rsquo;Acc&egrave;s aux Services d&rsquo;Eau et d&rsquo;Assainissement en RDC (PASEA) Cr&eacute;dit IDA N&deg; 73390-ZR Recrutement d&rsquo;un Consultant (Firme) pour l&rsquo;&eacute;laboration de l&#39;Etude d&#39;impact Environnemental et Social (EIES) et Plan d&#39;actions de R&eacute;installation (PAR) pour les syst&egrave;mes d&#39;alimentation en eau potable (AEP) des secteurs de Mudiba, Movo Nkatshia et Kalonji Sud au Kasa&iuml; oriental AVIS D&rsquo;APPEL PUBLIC A MANIFESTATIO",
-      "source": "World Bank",
-      "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00482395",
-      "_source_label": "World Bank",
-      "notice_type_normalized": "관심표명(EOI)",
-      "consortium_signal": false,
-      "traffic_survey_signal": false,
-      "first_seen": "2026-11-20"
-    },
-    {
-      "id": "wb-OP00482193",
-      "notice_type": "Request for Expression of Interest",
-      "notice_date": "18-Nov-2026",
-      "submission_date": "2026-12-03T00:00:00Z",
-      "country": "Senegal",
-      "project_id": "P176419",
-      "project_name": "Enhancing Connectivity in the Northern and Central Agricultural Production Areas of Senegal Project",
-      "bid_reference_no": "SN-AGEROUTE-367878-CS-QCBS",
-      "bid_description": "Sélection d'un consultant pour la mise à jour de la stratégie nationale des transports (terrestres, maritimes et aériens) du Sénégal dans le cadre de l'appui institutionnel à la Direction Générale des Transports Terrestres (DGTT)",
-      "procurement_method": "Quality And Cost-Based Selection",
-      "procurement_group": "CS",
-      "summary": "AVIS D&rsquo;APPEL PUBLIC A MANIFESTATION D&rsquo;INTERET Pays : SENEGAL NOM DU PROJET : projet d&rsquo;am&eacute;lioration de la connectivit&eacute; des zones agricoles (PCZA) du Nord et du Centre N&deg; DE CREDIT : IDA 70550, IDA 70560 et IDA-73400 Intitul&eacute; de la mission : S&eacute;lection d&rsquo;un consultant pour l&rsquo;&eacute;laboration de la Strat&eacute;gie nationale int&eacute;gr&eacute;e des transports du S&eacute;n&eacute;gal &agrave; l&rsquo;horizon 2050, dans le cadre de l&",
-      "source": "World Bank",
-      "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00482193",
-      "_source_label": "World Bank",
-      "notice_type_normalized": "관심표명(EOI)",
-      "consortium_signal": false,
-      "traffic_survey_signal": false,
-      "first_seen": "2026-11-20"
-    },
-    {
       "id": "wb-OP00482306",
       "notice_type": "Request for Expression of Interest",
       "notice_date": "18-Nov-2026",
@@ -989,48 +926,6 @@
       "consortium_signal": false,
       "traffic_survey_signal": false,
       "first_seen": "2026-11-20"
-    },
-    {
-      "id": "wb-OP00482207",
-      "notice_type": "Request for Expression of Interest",
-      "notice_date": "17-Nov-2026",
-      "submission_date": "2026-12-03T00:00:00Z",
-      "country": "Angola",
-      "project_id": "P181978",
-      "project_name": "Angola Sustainable Urban Mobility Project Preparation Grant",
-      "bid_reference_no": "AO-ANTT-565666-CS-CQS",
-      "bid_description": "Contratação de uma Firma para efectuar Estudos de Demanda e a Avaliação de Impacto Laboral.",
-      "procurement_method": "Consultant Qualification  Selection",
-      "procurement_group": "CS",
-      "summary": "Assignment Title: CONSULTING SERVICES FOR TRANSPORT DEMAND AND SUPPLY DATA COLLECTION AND ANALYSIS AND LABOUR AND ENVIRONMENTAL IMPACT ASSESSMENT. Reference N. &ordm; AO-ANTT- 565666-CS-CQS The National Land Transport Agency (ANTT) has received a Grant from the World Bank to cover the costs associated with the preparation of the Angola Sustainable Urban Mobility Project and intends to use part of the funds to procure consulting services. The consulting includes: Identify and map the actual publi",
-      "source": "World Bank",
-      "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00482207",
-      "_source_label": "World Bank",
-      "notice_type_normalized": "관심표명(EOI)",
-      "consortium_signal": false,
-      "traffic_survey_signal": false,
-      "first_seen": "2026-11-19"
-    },
-    {
-      "id": "wb-OP00481858",
-      "notice_type": "Request for Expression of Interest",
-      "notice_date": "17-Nov-2026",
-      "submission_date": "2026-12-03T00:00:00Z",
-      "country": "Cote d'Ivoire",
-      "project_id": "P175982",
-      "project_name": "Forest Investment Project, phase 2",
-      "bid_reference_no": "CI-FIP2-579070-CS-QCBS",
-      "bid_description": "Recrutement d’un Consultant (Firme) pour la maitrise d'œuvre des travaux de Reprofilage Lourd et Traitement de Points Critiques (RLTPC) de 250,95 km de pistes rurales dans les agro-forêts du PIF 2",
-      "procurement_method": "Quality And Cost-Based Selection",
-      "procurement_group": "CS",
-      "summary": "AVIS A MANIFESTATION D&rsquo;INTER&Ecirc;T RECRUTEMENT D&rsquo;UN CONSULTANT (FIRME) POUR LA MAITRISE D&rsquo;&OElig;UVRE DES TRAVAUX DE REPROFILAGE LOURD ET TRAITEMENT DE POINTS CRITIQUES (RLTPC) DE 250,95 KM DE PISTES RURALES DANS LES AGRO-FOR&Ecirc;TS DU PIF 2 Pays : C&Ocirc;TE D&rsquo;IVOIRE Nom du projet : PROJET D&rsquo;INVESTISSEMENT FORESTIER &ndash; PHASE II (PIF II) Cr&eacute;dit n&deg; : 7187-CI R&eacute;f&eacute;rence : N&deg; CI-FIP2-579070-CS-QCBS 1. Le Gouvernement de la R&eacute;",
-      "source": "World Bank",
-      "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00481858",
-      "_source_label": "World Bank",
-      "notice_type_normalized": "관심표명(EOI)",
-      "consortium_signal": false,
-      "traffic_survey_signal": false,
-      "first_seen": "2026-11-19"
     },
     {
       "id": "wb-OP00482232",
@@ -1138,27 +1033,6 @@
       "first_seen": "2026-11-17"
     },
     {
-      "id": "wb-OP00481449",
-      "notice_type": "Request for Expression of Interest",
-      "notice_date": "13-Nov-2026",
-      "submission_date": "2026-12-03T00:00:00Z",
-      "country": "Ethiopia",
-      "project_id": "P180076",
-      "project_name": "Lowlands Livelihood Resilience Project, Phase Two (LLRP II)",
-      "bid_reference_no": "ET-SWE-RPCU-571298-CS-QCBS",
-      "bid_description": "Consultancy Service for Construction Supervision for Construction of   Goma water supply & sanitation subproject from borehole Water",
-      "procurement_method": "Quality And Cost-Based Selection",
-      "procurement_group": "CS",
-      "summary": "REQUEST FOR EXPRESSIONS OF INTEREST (CONSULTING SERVICES &ndash; FIRMS SELECTION) Country: ETHIOPIA Project: LOWLANDS LIVILIHOOD RESILENCE PROJECT PHAE II (LLRP II) Loan No./Credit No./ Grant No.: 75190 Assignment Title: Consultancy Service for Construction Supervision for Construction of Goma water supply &amp; sanitation subproject from borehole Water in Meanit Goldia woreda ,West Omo Zone Reference No . : ET-SWE-RPCU-571298-CS-QCBS The Federal Democratic Republic of Ethiopia, Ministry of Irri",
-      "source": "World Bank",
-      "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00481449",
-      "_source_label": "World Bank",
-      "notice_type_normalized": "관심표명(EOI)",
-      "consortium_signal": false,
-      "traffic_survey_signal": false,
-      "first_seen": "2026-11-15"
-    },
-    {
       "id": "wb-OP00481406",
       "notice_type": "Request for Expression of Interest",
       "notice_date": "13-Nov-2026",
@@ -1201,27 +1075,6 @@
       "first_seen": "2026-11-13"
     },
     {
-      "id": "wb-OP00480381",
-      "notice_type": "Request for Expression of Interest",
-      "notice_date": "10-Nov-2026",
-      "submission_date": "2026-12-03T00:00:00Z",
-      "country": "Cote d'Ivoire",
-      "project_id": "P177062",
-      "project_name": "Sustainable and Inclusive Secondary Cities Project",
-      "bid_reference_no": "CI-PARU-578786-CS-QCBS",
-      "bid_description": "Sélection d’un Consultant pour le suivi et contrôle des travaux de construction des voiries urbaines et des ouvrages de drainage des eaux pluviales dans la commune de Boundiali",
-      "procurement_method": "Quality And Cost-Based Selection",
-      "procurement_group": "CS",
-      "summary": "APPEL A MANIFESTATIONS D&rsquo;INT&Eacute;R&Ecirc;T C&Ocirc;TE D&rsquo;IVOIRE PROJET DE D&Eacute;VELOPPEMENT DURABLE ET INCLUSIF DES VILLES SECONDAIRES Num&eacute;ro de Pr&ecirc;t/Cr&eacute;dit/Don : Cr&eacute;dit IDA N&deg; 7287-CI Intitul&eacute; de la Mission : Recrutement d&rsquo;un Consultant pour le suivi et contr&ocirc;le des travaux de construction des voiries urbaines et des ouvrages de drainage des eaux pluviales dans la commune de Boundiali. N&deg; de r&eacute;f&eacute;rence : N &deg;",
-      "source": "World Bank",
-      "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00480381",
-      "_source_label": "World Bank",
-      "notice_type_normalized": "관심표명(EOI)",
-      "consortium_signal": false,
-      "traffic_survey_signal": false,
-      "first_seen": "2026-11-12"
-    },
-    {
       "id": "wb-OP00480604",
       "notice_type": "Request for Expression of Interest",
       "notice_date": "10-Nov-2026",
@@ -1241,27 +1094,6 @@
       "consortium_signal": false,
       "traffic_survey_signal": false,
       "first_seen": "2026-11-12"
-    },
-    {
-      "id": "wb-OP00478592",
-      "notice_type": "Request for Expression of Interest",
-      "notice_date": "03-Nov-2026",
-      "submission_date": "2026-12-03T00:00:00Z",
-      "country": "Cambodia",
-      "project_id": "P179159",
-      "project_name": "Skills for Better Jobs Project",
-      "bid_reference_no": "MLVT-CS-20-A",
-      "bid_description": "Consultancy Firm to Support the Upgrading of the Job Matching Portal (Digital) of the National Employment Agency and Developing the Labour Market Information System (LMIS)",
-      "procurement_method": "Quality And Cost-Based Selection",
-      "procurement_group": "CS",
-      "summary": "KINGDOM OF CAMBODIA NATION RELIGION KING Skills for Better Jobs Project (SBJ) IDA Credit No. 75480-KH Request for Expression of Interest (REoI) CONSULTING SERVICES OF THE FIRM to Consultancy Firm to Support the Upgrading of the Job Matching Portal (Digital) of the National Employment Agency and Developing the Labour Market Information System (LMIS) (MLVT-CS-20-A) Cambodia Ministry of Labour and Vocational Training (MLVT) Skills for Better Jobs Project (SBJ) World Bank: IDA Credit No. 75480-KH Re",
-      "source": "World Bank",
-      "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00478592",
-      "_source_label": "World Bank",
-      "notice_type_normalized": "관심표명(EOI)",
-      "consortium_signal": false,
-      "traffic_survey_signal": false,
-      "first_seen": "2026-11-10"
     },
     {
       "id": "icak-503771",
@@ -2222,26 +2054,6 @@
       "consortium_signal": false,
       "traffic_survey_signal": false,
       "first_seen": "2026-11-21"
-    },
-    {
-      "id": "kind-11586",
-      "notice_type": "사전규격 공개",
-      "notice_date": "2026-11-19",
-      "submission_date": "",
-      "country": "",
-      "project_id": "11586",
-      "project_name": "[사전규격 공개] 미국 Kansas City West Bottoms Redevelopment Project 본 타당성조사",
-      "bid_reference_no": "",
-      "bid_description": "",
-      "procurement_method": "",
-      "summary": "",
-      "source": "KIND",
-      "source_url": "https://www.kindkorea.or.kr/pages/72?id=11586&menuMode=READ&q=",
-      "_source_label": "KIND",
-      "notice_type_normalized": "사전공개",
-      "consortium_signal": false,
-      "traffic_survey_signal": false,
-      "first_seen": "2026-11-20"
     }
   ]
 }
