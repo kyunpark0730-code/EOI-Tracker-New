@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-06T02:18:10.702210+00:00",
-  "today_kst": "2026-12-06",
+  "generated_at": "2026-12-07T02:30:35.770670+00:00",
+  "today_kst": "2026-12-07",
   "sources": [
-    "World Bank 577건",
+    "World Bank 571건",
     "한국건설엔지니어링협회 0건",
     "ADB 0건",
     "나라장터(G2B) 0건",
@@ -13,23 +13,23 @@
   ],
   "source_status": {
     "World Bank": {
-      "last_success": "2026-12-06",
+      "last_success": "2026-12-07",
       "consecutive_failures": 0
     },
     "한국건설엔지니어링협회": {
       "last_success": "2026-09-25",
-      "consecutive_failures": 72
+      "consecutive_failures": 73
     },
     "ADB": {
       "last_success": "알 수 없음",
-      "consecutive_failures": 234
+      "consecutive_failures": 235
     },
     "나라장터(G2B)": {
       "last_success": "2026-11-25",
-      "consecutive_failures": 11
+      "consecutive_failures": 12
     },
     "해외건설협회(ICAK)": {
-      "last_success": "2026-12-06",
+      "last_success": "2026-12-07",
       "consecutive_failures": 0
     },
     "EIB": {
@@ -37,17 +37,80 @@
       "consecutive_failures": 0
     },
     "KIND": {
-      "last_success": "2026-12-06",
+      "last_success": "2026-12-07",
       "consecutive_failures": 0
     },
     "AIIB": {
-      "last_success": "2026-12-06",
+      "last_success": "2026-12-07",
       "consecutive_failures": 0
     }
   },
-  "count": 102,
-  "new_today_count": 8,
+  "count": 104,
+  "new_today_count": 2,
   "notices": [
+    {
+      "id": "wb-OP00485757",
+      "notice_type": "Request for Expression of Interest",
+      "notice_date": "05-Dec-2026",
+      "submission_date": "2026-12-14T00:00:00Z",
+      "country": "Bolivia",
+      "project_id": "P516619",
+      "project_name": "Enhancing Transport Sector Institutional and Financial Sustainability",
+      "bid_reference_no": "BO-UTA-580789-CS-QCBS",
+      "bid_description": "EDTP — Rehabilitación Carretera Tiquina -  Copacabana (Vial - Carretera)",
+      "procurement_method": "Quality And Cost-Based Selection",
+      "procurement_group": "CS",
+      "summary": "INVITACION A PRESENTAR EXPRESIONES DE INTERES (SERVICIOS DE CONSULTORIA-SELECCI&Oacute;N DE FIRMAS) BOLIVIA PROYECTO : &ldquo; PROGRAMA PARA EL FORTALECIMIENTO DE LA SOSTENIBILIDAD INSTITUCIONAL Y FINANCIERA DEL SECTOR DEL TRANSPORTE &rdquo; COOPERACI&Oacute;N T&Eacute;CNICA NO REEMBOLSABLE GRANT N&deg; TFD1775 T&iacute;tulo Asignado : &ldquo;EDTP &mdash; Rehabilitaci&oacute;n Tiquina - Copacabana (vial - Carretera)&rdquo; El Estado Plurinacional de Bolivia ha recibido una donaci&oacute;n del Ba",
+      "source": "World Bank",
+      "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485757",
+      "_source_label": "World Bank",
+      "notice_type_normalized": "관심표명(EOI)",
+      "consortium_signal": false,
+      "traffic_survey_signal": false,
+      "first_seen": "2026-12-06"
+    },
+    {
+      "id": "wb-OP00485810",
+      "notice_type": "Request for Expression of Interest",
+      "notice_date": "05-Dec-2026",
+      "submission_date": "2026-12-23T00:00:00Z",
+      "country": "Ethiopia",
+      "project_id": "P180076",
+      "project_name": "Lowlands Livelihood Resilience Project, Phase Two (LLRP II)",
+      "bid_reference_no": "ET-SWE-RPCU-576459-CS-QCBS",
+      "bid_description": "Consultancy Service for Construction Supervision for Construction of   Jamu-Kudum-Darja-Shasha gravel  road [31 Km] in Meanit Shasha  ,  Tum-Haro gravel road [17 Km] and Tum medium span bridge (20m span) in Maji   &  Gara medium span bridge (16m) in Goba",
+      "procurement_method": "Quality And Cost-Based Selection",
+      "procurement_group": "CS",
+      "summary": "REQUEST FOR EXPRESSIONS OF INTEREST (CONSULTING SERVICES &ndash; FIRMS SELECTION) Country: ETHIOPIA Project: LOWLANDS LIVILIHOOD RESILENCE PROJECT PHAE II (LLRP II) Loan No./Credit No./ Grant No.: 75190 Assignment Title: Consultancy Service for Construction Supervision for Construction of Jamu-Kudum-Darja-Shasha gravel road [31 Km] in Meanit Shasha woreda , Tum-Haro gravel road [17 Km] and Tum medium span bridge (20m span) in Maji woreda &amp; Gara medium span bridge (16m) in Goba woreda Referen",
+      "source": "World Bank",
+      "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485810",
+      "_source_label": "World Bank",
+      "notice_type_normalized": "관심표명(EOI)",
+      "consortium_signal": false,
+      "traffic_survey_signal": false,
+      "first_seen": "2026-12-07"
+    },
+    {
+      "id": "wb-OP00485803",
+      "notice_type": "Request for Expression of Interest",
+      "notice_date": "05-Dec-2026",
+      "submission_date": "2026-12-24T00:00:00Z",
+      "country": "Ethiopia",
+      "project_id": "P180076",
+      "project_name": "Lowlands Livelihood Resilience Project, Phase Two (LLRP II)",
+      "bid_reference_no": "ET-ILLD-571825-CS-QCBS",
+      "bid_description": "Consultancy Service to Conduct Mid Term  Evaluation Survey  (MTR) for LLRP-II",
+      "procurement_method": "Quality And Cost-Based Selection",
+      "procurement_group": "CS",
+      "summary": "REQUEST OF EXPRESSIONS OF INTEREST (CONSULTING SERVICES&ndash;FIRMS SELECTION) Country: The Federal Democratic Republic of Ethiopia Name of Project: Lowlands Livelihood Resilience Project, Phase Two (LLRP II) Project ID: P180076, IDA-75190 ET Assignment Title: - Consultancy Services Consultancy Service to Conduct Mid Term Evaluation Survey (MTR) for LLRP-II The Federal Democratic Republic of Ethiopia, Ministry of Irrigation and Lowlands has received financing from the World Bank towards the cost",
+      "source": "World Bank",
+      "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485803",
+      "_source_label": "World Bank",
+      "notice_type_normalized": "관심표명(EOI)",
+      "consortium_signal": false,
+      "traffic_survey_signal": false,
+      "first_seen": "2026-12-07"
+    },
     {
       "id": "wb-OP00485761",
       "notice_type": "Request for Expression of Interest",
@@ -63,27 +126,6 @@
       "summary": "INVITACION A PRESENTAR EXPRESIONES DE INTERES (SERVICIOS DE CONSULTORIA-SELECCI&Oacute;N DE FIRMAS) BOLIVIA PROYECTO : &ldquo; PROGRAMA PARA EL FORTALECIMIENTO DE LA SOSTENIBILIDAD INSTITUCIONAL Y FINANCIERA DEL SECTOR TRANSPORTE &rdquo; COOPERACI&Oacute;N T&Eacute;CNICA NO REEMBOLSABLE GRANT N&deg; TFD1775 T&iacute;tulo Asignado : EDTP Para Mejora y Optimizaci&oacute;n del Modelo de Gesti&oacute;n Institucional, Infraestructura y Equipamiento Tecnol&oacute;gico del Sistema Electr&oacute;nico de",
       "source": "World Bank",
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485761",
-      "_source_label": "World Bank",
-      "notice_type_normalized": "관심표명(EOI)",
-      "consortium_signal": false,
-      "traffic_survey_signal": false,
-      "first_seen": "2026-12-06"
-    },
-    {
-      "id": "wb-OP00485757",
-      "notice_type": "Request for Expression of Interest",
-      "notice_date": "04-Dec-2026",
-      "submission_date": "2026-12-14T00:00:00Z",
-      "country": "Bolivia",
-      "project_id": "P516619",
-      "project_name": "Enhancing Transport Sector Institutional and Financial Sustainability",
-      "bid_reference_no": "BO-UTA-580789-CS-QCBS",
-      "bid_description": "EDTP — Rehabilitación Carretera Tiquina -  Copacabana (Vial - Carretera)",
-      "procurement_method": "Quality And Cost-Based Selection",
-      "procurement_group": "CS",
-      "summary": "INVITACION A PRESENTAR EXPRESIONES DE INTERES (SERVICIOS DE CONSULTORIA-SELECCI&Oacute;N DE FIRMAS) BOLIVIA PROYECTO : &ldquo; PROGRAMA PARA EL FORTALECIMIENTO DE LA SOSTENIBILIDAD INSTITUCIONAL Y FINANCIERA DEL SECTOR DEL TRANSPORTE &rdquo; COOPERACI&Oacute;N T&Eacute;CNICA NO REEMBOLSABLE GRANT N&deg; TFD1775 T&iacute;tulo Asignado : &ldquo;EDTP &mdash; Rehabilitaci&oacute;n Tiquina - Copacabana (vial - Carretera)&rdquo; El Estado Plurinacional de Bolivia ha recibido una donaci&oacute;n del Ba",
-      "source": "World Bank",
-      "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485757",
       "_source_label": "World Bank",
       "notice_type_normalized": "관심표명(EOI)",
       "consortium_signal": false,
