@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-07T02:30:35.770670+00:00",
-  "today_kst": "2026-12-07",
+  "generated_at": "2026-12-08T07:06:31.328070+00:00",
+  "today_kst": "2026-12-08",
   "sources": [
-    "World Bank 571건",
+    "World Bank 546건",
     "한국건설엔지니어링협회 0건",
     "ADB 0건",
     "나라장터(G2B) 0건",
     "해외건설협회(ICAK) 3건",
     "EIB 36건",
     "KIND 10건",
-    "AIIB 9건"
+    "AIIB 10건"
   ],
   "source_status": {
     "World Bank": {
-      "last_success": "2026-12-07",
+      "last_success": "2026-12-08",
       "consecutive_failures": 0
     },
     "한국건설엔지니어링협회": {
       "last_success": "2026-09-25",
-      "consecutive_failures": 73
+      "consecutive_failures": 74
     },
     "ADB": {
       "last_success": "알 수 없음",
-      "consecutive_failures": 235
+      "consecutive_failures": 236
     },
     "나라장터(G2B)": {
       "last_success": "2026-11-25",
-      "consecutive_failures": 12
+      "consecutive_failures": 13
     },
     "해외건설협회(ICAK)": {
-      "last_success": "2026-12-07",
+      "last_success": "2026-12-08",
       "consecutive_failures": 0
     },
     "EIB": {
@@ -37,17 +37,58 @@
       "consecutive_failures": 0
     },
     "KIND": {
-      "last_success": "2026-12-07",
+      "last_success": "2026-12-08",
       "consecutive_failures": 0
     },
     "AIIB": {
-      "last_success": "2026-12-07",
+      "last_success": "2026-12-08",
       "consecutive_failures": 0
     }
   },
-  "count": 104,
-  "new_today_count": 2,
+  "count": 102,
+  "new_today_count": 4,
   "notices": [
+    {
+      "id": "aiib-https://www.aiib.org/en/projects/details/2026/_download/Cambodia/GPN_P000837_Procurement_AIIB-HJR-2.pdf",
+      "notice_type": "General Procurement Notice",
+      "notice_date": "Dec 7, 2026",
+      "submission_date": "",
+      "country": "Cambodia",
+      "project_id": "",
+      "project_name": "Urban Infrastructure Development Project",
+      "bid_reference_no": "",
+      "bid_description": "",
+      "procurement_method": "",
+      "summary": "",
+      "source": "AIIB",
+      "source_url": "https://www.aiib.org/en/projects/details/2026/_download/Cambodia/GPN_P000837_Procurement_AIIB-HJR-2.pdf",
+      "_source_label": "AIIB",
+      "notice_type_normalized": "사전공개",
+      "consortium_signal": false,
+      "traffic_survey_signal": false,
+      "first_seen": "2026-12-08"
+    },
+    {
+      "id": "wb-OP00485849",
+      "notice_type": "Request for Expression of Interest",
+      "notice_date": "06-Dec-2026",
+      "submission_date": "2026-12-22T00:00:00Z",
+      "country": "Bangladesh",
+      "project_id": "P173019",
+      "project_name": "Bangladesh Road Safety Project",
+      "bid_reference_no": "SP(RHD)-4",
+      "bid_description": "Consulting Service by Financial Management Firm for Fiduciary and Contract Compliance Review of Commercial Driver Training Activities by BRTC under Bangladesh Road Safety Project",
+      "procurement_method": "Consultant Qualification  Selection",
+      "procurement_group": "CS",
+      "summary": "Request for Expression of Interest (EOI) For Selection of Consulting Firm Country: Bangladesh Bangladesh Road Safety Project Credit No. 70590 Project ID No. P173019 Service Title : Consulting Service by Financial Management Firm for Fiduciary and Contract Compliance Review of Commercial Driver Training Activities by BRTC under Bangladesh Road Safety Project Package No.: SP(RHD)-04 The Government of the People&#39;s Republic of Bangladesh has received financing from the World Bank towards the cos",
+      "source": "World Bank",
+      "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485849",
+      "_source_label": "World Bank",
+      "notice_type_normalized": "관심표명(EOI)",
+      "consortium_signal": false,
+      "traffic_survey_signal": false,
+      "first_seen": "2026-12-08"
+    },
     {
       "id": "wb-OP00485757",
       "notice_type": "Request for Expression of Interest",
@@ -636,27 +677,6 @@
       "first_seen": "2026-12-03"
     },
     {
-      "id": "wb-OP00482106",
-      "notice_type": "Request for Expression of Interest",
-      "notice_date": "30-Nov-2026",
-      "submission_date": "2026-12-07T00:00:00Z",
-      "country": "Montenegro",
-      "project_id": "P510187",
-      "project_name": "Waste Management Reform Project",
-      "bid_reference_no": "MNE-WMRP-9949-ME-CS-CQS-26-1.1.1",
-      "bid_description": "National Municipal Waste Composition Study for Montenegro\n(with a Chapter 33 Plastic Own Resource Module)",
-      "procurement_method": "Consultant Qualification  Selection",
-      "procurement_group": "CS",
-      "summary": "Ministry of Ecology, Sustainable Development, and Northern Region Development The Montenegro Waste Sector Improvement Project (MWSIP) Request for Expressions of Interest National Municipal Waste Composition Study for Montenegro with a Chapter 33 Plastic Own Resource Module Consulting Services: CQS Loan No. P510187- ME Reference No. MNE-WMRP-9949-ME-CS-CQS-26-1.1.1 November 30, 2026 (November 17, 2026) The Government of Montenegro (the Recipient) has received financing from the International Bank",
-      "source": "World Bank",
-      "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00482106",
-      "_source_label": "World Bank",
-      "notice_type_normalized": "관심표명(EOI)",
-      "consortium_signal": false,
-      "traffic_survey_signal": false,
-      "first_seen": "2026-11-19"
-    },
-    {
       "id": "wb-OP00484644",
       "notice_type": "Request for Expression of Interest",
       "notice_date": "30-Nov-2026",
@@ -697,27 +717,6 @@
       "consortium_signal": false,
       "traffic_survey_signal": false,
       "first_seen": "2026-12-03"
-    },
-    {
-      "id": "wb-OP00484295",
-      "notice_type": "Request for Expression of Interest",
-      "notice_date": "27-Nov-2026",
-      "submission_date": "2026-12-11T00:00:00Z",
-      "country": "Western and Central Africa",
-      "project_id": "P178497",
-      "project_name": "Harmonizing and Improving Statistics in West and Central Africa - Series of Projects 1 (HISWACA - SO",
-      "bid_reference_no": "GM-GBOS - GAMBIA-579912-CS-CQS",
-      "bid_description": "Recruitment of a firm to conduct GBoS’ IT Needs Assessment, Data Architecture Design, GIS Modernisation, and Data Science Strategy",
-      "procurement_method": "Consultant Qualification  Selection",
-      "procurement_group": "CS",
-      "summary": "Harmonizing and Improving Statistics in West and Central Africa ( HISWACA) Project Implementation Unit (PIU), C/o Gambia Bureau of Statistics, Mansa Musa Faal Complex, Bijilo West Coast Region REQUEST FOR EXPRESSION OF INTEREST TERMS OF REFERENCE GBoS IT Needs Assessment, Data Architecture Design, GIS Modernization, and Data Science Strategy Harmonizing and Improving Statistics in West and Central Africa - Series of Projects 1 (HISWACA-SOP1) Introduction The Gambia Bureau of Statistics (GBoS) is",
-      "source": "World Bank",
-      "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484295",
-      "_source_label": "World Bank",
-      "notice_type_normalized": "관심표명(EOI)",
-      "consortium_signal": false,
-      "traffic_survey_signal": false,
-      "first_seen": "2026-11-29"
     },
     {
       "id": "wb-OP00484247",
@@ -1033,27 +1032,6 @@
       "first_seen": "2026-11-25"
     },
     {
-      "id": "wb-OP00483078",
-      "notice_type": "Request for Expression of Interest",
-      "notice_date": "22-Nov-2026",
-      "submission_date": "2026-12-07T00:00:00Z",
-      "country": "Tuvalu",
-      "project_id": "P182093",
-      "project_name": "Project Preparation for Pacific Island Countries Teacher Upgrading and Resourcing for the Early Year",
-      "bid_reference_no": "TV-MEYS-560468-CS-CQS",
-      "bid_description": "International Infrastructure Consultant - Early Childhood Infrastructure Study",
-      "procurement_method": "Consultant Qualification  Selection",
-      "procurement_group": "CS",
-      "summary": "REQUEST FOR EXPRESSIONS OF INTEREST CONSULTANT&rsquo;S QUALIFICATIONS BASED SELECTION (CQS) Name of Project Project Preparation for Pacific Island Countries Teacher Upgrading and Resourcing for the Early Years (PICTURE) Loan No/Credit No/ Grand Number IDA-E5510 Assignment Title International Infrastructure Consultant - Early Childhood Infrastructure Study Procurement Plan Ref Number TV-MEYS-560468-CS-CQS Country of Delivery TUVALU The Ministry of Education and Human Resources Development (MEHRD)",
-      "source": "World Bank",
-      "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00483078",
-      "_source_label": "World Bank",
-      "notice_type_normalized": "관심표명(EOI)",
-      "consortium_signal": false,
-      "traffic_survey_signal": false,
-      "first_seen": "2026-11-25"
-    },
-    {
       "id": "wb-OP00479310",
       "notice_type": "Request for Expression of Interest",
       "notice_date": "22-Nov-2026",
@@ -1115,27 +1093,6 @@
       "consortium_signal": false,
       "traffic_survey_signal": false,
       "first_seen": "2026-11-22"
-    },
-    {
-      "id": "wb-OP00427876",
-      "notice_type": "Request for Expression of Interest",
-      "notice_date": "18-Nov-2026",
-      "submission_date": "2026-12-07T00:00:00Z",
-      "country": "Congo, Democratic Republic of",
-      "project_id": "P508410",
-      "project_name": "DRC Urban Flood Resilience Project",
-      "bid_reference_no": "ZR-PRIUR-513367-CS-QCBS",
-      "bid_description": "Recrutement d'une ONG chargée de la mise en œuvre du Plan de mobilisation des parties prenantes du Projet à Kinshasa",
-      "procurement_method": "Quality And Cost-Based Selection",
-      "procurement_group": "CS",
-      "summary": "APPEL A MANIFESTATIONS D&rsquo;INTERET N&deg;072/MITP/CI/PRIUR/2026 (SERVICES CONSULTANT &ndash; ACCORD CADRE &ndash; SELECTION DE FIRMES) REPUBLIQUE DEMOCRATIQUE DU CONGO PROJET DE RESILIENCE AUX INONDATIONS URBAINES EN REPUBLIQUE DEMOCRATIQUE DU CONGO &laquo; PRIUR &raquo; N &deg; de Pr&ecirc;t/cr&eacute;dit/Don : IDA- D78030 Recrutement d&#39;une ONG charg&eacute;e de la mise en &oelig;uvre du Plan de Mobilisation des Parties Prenantes du Projet &agrave; Kinshasa N&deg; de r&eacute;f&eacute;r",
-      "source": "World Bank",
-      "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00427876",
-      "_source_label": "World Bank",
-      "notice_type_normalized": "관심표명(EOI)",
-      "consortium_signal": false,
-      "traffic_survey_signal": false,
-      "first_seen": "2026-11-20"
     },
     {
       "id": "wb-OP00482392",
@@ -2024,6 +1981,46 @@
       "first_seen": "2026-08-18"
     },
     {
+      "id": "kind-11619",
+      "notice_type": "입찰공고 26-047호",
+      "notice_date": "2026-12-08",
+      "submission_date": "",
+      "country": "",
+      "project_id": "11619",
+      "project_name": "[입찰공고 26-047호] 미국 Kansas City West Bottoms Redevelopment Project 본 타당성조사",
+      "bid_reference_no": "",
+      "bid_description": "",
+      "procurement_method": "",
+      "summary": "",
+      "source": "KIND",
+      "source_url": "https://www.kindkorea.or.kr/pages/72?id=11619&menuMode=READ&q=",
+      "_source_label": "KIND",
+      "notice_type_normalized": "입찰공고",
+      "consortium_signal": false,
+      "traffic_survey_signal": false,
+      "first_seen": "2026-12-08"
+    },
+    {
+      "id": "kind-11616",
+      "notice_type": "입찰공고 26-046호",
+      "notice_date": "2026-12-07",
+      "submission_date": "",
+      "country": "",
+      "project_id": "11616",
+      "project_name": "[입찰공고 26-046호] 2027년 정보화 통합유지보수 용역(재공고)",
+      "bid_reference_no": "",
+      "bid_description": "",
+      "procurement_method": "",
+      "summary": "",
+      "source": "KIND",
+      "source_url": "https://www.kindkorea.or.kr/pages/72?id=11616&menuMode=READ&q=",
+      "_source_label": "KIND",
+      "notice_type_normalized": "입찰공고",
+      "consortium_signal": false,
+      "traffic_survey_signal": false,
+      "first_seen": "2026-12-08"
+    },
+    {
       "id": "kind-11602",
       "notice_type": "입찰공고 26-043호",
       "notice_date": "2026-11-30",
@@ -2142,46 +2139,6 @@
       "consortium_signal": false,
       "traffic_survey_signal": false,
       "first_seen": "2026-11-25"
-    },
-    {
-      "id": "kind-11589",
-      "notice_type": "사전규격 공개",
-      "notice_date": "2026-11-24",
-      "submission_date": "",
-      "country": "",
-      "project_id": "11589",
-      "project_name": "[사전규격 공개] 2027년 KIND 종합 홍보 대행 용역",
-      "bid_reference_no": "",
-      "bid_description": "",
-      "procurement_method": "",
-      "summary": "",
-      "source": "KIND",
-      "source_url": "https://www.kindkorea.or.kr/pages/72?id=11589&menuMode=READ&q=",
-      "_source_label": "KIND",
-      "notice_type_normalized": "사전공개",
-      "consortium_signal": false,
-      "traffic_survey_signal": false,
-      "first_seen": "2026-11-25"
-    },
-    {
-      "id": "kind-11587",
-      "notice_type": "사전규격 공개",
-      "notice_date": "2026-11-20",
-      "submission_date": "",
-      "country": "",
-      "project_id": "11587",
-      "project_name": "[사전규격 공개] 2027년 정보화 통합유지보수 용역",
-      "bid_reference_no": "",
-      "bid_description": "",
-      "procurement_method": "",
-      "summary": "",
-      "source": "KIND",
-      "source_url": "https://www.kindkorea.or.kr/pages/72?id=11587&menuMode=READ&q=",
-      "_source_label": "KIND",
-      "notice_type_normalized": "사전공개",
-      "consortium_signal": false,
-      "traffic_survey_signal": false,
-      "first_seen": "2026-11-21"
     }
   ]
 }
