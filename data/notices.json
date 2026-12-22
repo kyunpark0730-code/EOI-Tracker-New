@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-21T00:23:08.154314+00:00",
-  "today_kst": "2026-12-21",
+  "generated_at": "2026-12-22T02:40:26.658094+00:00",
+  "today_kst": "2026-12-22",
   "sources": [
-    "World Bank 549건",
+    "World Bank 508건",
     "한국건설엔지니어링협회 0건",
     "ADB 0건",
     "나라장터(G2B) 0건",
-    "해외건설협회(ICAK) 3건",
-    "EIB 41건",
+    "해외건설협회(ICAK) 4건",
+    "EIB 40건",
     "KIND 10건",
     "AIIB 8건"
   ],
   "source_status": {
     "World Bank": {
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-22",
       "consecutive_failures": 0
     },
     "한국건설엔지니어링협회": {
       "last_success": "2026-09-25",
-      "consecutive_failures": 87
+      "consecutive_failures": 88
     },
     "ADB": {
       "last_success": "알 수 없음",
-      "consecutive_failures": 249
+      "consecutive_failures": 250
     },
     "나라장터(G2B)": {
       "last_success": "2026-12-20",
-      "consecutive_failures": 1
+      "consecutive_failures": 2
     },
     "해외건설협회(ICAK)": {
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-22",
       "consecutive_failures": 0
     },
     "EIB": {
@@ -37,16 +37,16 @@
       "consecutive_failures": 0
     },
     "KIND": {
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-22",
       "consecutive_failures": 0
     },
     "AIIB": {
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-22",
       "consecutive_failures": 0
     }
   },
-  "count": 104,
-  "new_today_count": 0,
+  "count": 101,
+  "new_today_count": 3,
   "notices": [
     {
       "id": "wb-OP00487932",
@@ -885,27 +885,6 @@
       "first_seen": "2026-12-06"
     },
     {
-      "id": "wb-OP00485417",
-      "notice_type": "Request for Expression of Interest",
-      "notice_date": "03-Dec-2026",
-      "submission_date": "2026-12-21T00:00:00Z",
-      "country": "Angola",
-      "project_id": "P181978",
-      "project_name": "Angola Sustainable Urban Mobility Project Preparation Grant",
-      "bid_reference_no": "AO-ANTT-565958-CS-QCBS",
-      "bid_description": "Contratação de um consultor, com vista a elaboração de um Plano de Negócio e Avaliação Regulamentar do Modelo Operacional dos Transportes Públicos",
-      "procurement_method": "Quality And Cost-Based Selection",
-      "procurement_group": "CS",
-      "summary": "REQUEST FOR EXPRESSIONS OF INTEREST (CONSULTING SERVICES &ndash; FIRMS SELECTION) ANGOLA ANGOLA SUSTAINABLE URBAN MOBILITY PROJECT GRANT N&ordm;. TF0C8933 Assignment Title: CONSULTING SERVICES FOR PUBLIC TRANSPORT OPERATIONS MODEL, BUSINESS PLAN AND REGULATORY ASSESSMENT Reference N. &ordm; AO-ANTT-565958-CS-QCBS The National Land Transport Agency (ANTT) has received a Grant from the World Bank to cover the costs associated with the preparation of the Angola Sustainable Urban Mobility Project an",
-      "source": "World Bank",
-      "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485417",
-      "_source_label": "World Bank",
-      "notice_type_normalized": "관심표명(EOI)",
-      "consortium_signal": false,
-      "traffic_survey_signal": false,
-      "first_seen": "2026-12-05"
-    },
-    {
       "id": "wb-OP00485382",
       "notice_type": "Request for Expression of Interest",
       "notice_date": "03-Dec-2026",
@@ -1032,48 +1011,6 @@
       "first_seen": "2026-12-04"
     },
     {
-      "id": "wb-OP00485013",
-      "notice_type": "Request for Expression of Interest",
-      "notice_date": "01-Dec-2026",
-      "submission_date": "2026-12-21T00:00:00Z",
-      "country": "Ethiopia",
-      "project_id": "P180076",
-      "project_name": "Lowlands Livelihood Resilience Project, Phase Two (LLRP II)",
-      "bid_reference_no": "ET-DR-RPCU-582814-CS-QCBS",
-      "bid_description": "Consultancy Services for Construction Supervision of Belewa–Serkema–Bura-Cheme Gravel Access Road (14.129 km) in Biyoawalle Woreda (Lot 1) and Adigafelema–Hulahulul Gravel Access Road (6.007 km) in Aseliso Woreda (Lot 2)",
-      "procurement_method": "Quality And Cost-Based Selection",
-      "procurement_group": "CS",
-      "summary": "REQUEST FOR EXPRESSIONS OF INTEREST (CONSULTING SERVICES &ndash; FIRMS SELECTION) Country: Federal Democratic Republic of Ethiopia Project: Lowlands Livelihood Resilience Project Phase Two (LLRP-II) Assignment Title : Consultancy Services for Construction Supervision of Belewa&ndash;Serkema&ndash;Bura-Cheme Gravel Access Road (14.129 km) in Biyoawalle Woreda (Lot 1) and Adigafelema&ndash;Hulahulul Gravel Access Road (6.007 km) in Aseliso Woreda (Lot 2) Credit No.: IDA- 7519-ET Procurement Refere",
-      "source": "World Bank",
-      "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485013",
-      "_source_label": "World Bank",
-      "notice_type_normalized": "관심표명(EOI)",
-      "consortium_signal": false,
-      "traffic_survey_signal": false,
-      "first_seen": "2026-12-03"
-    },
-    {
-      "id": "wb-OP00484847",
-      "notice_type": "Request for Expression of Interest",
-      "notice_date": "01-Dec-2026",
-      "submission_date": "2026-12-21T00:00:00Z",
-      "country": "Niger",
-      "project_id": "P174414",
-      "project_name": "Niger Integrated Water Security Platform Project (Niger-IWSP Project)",
-      "bid_reference_no": "NE-PISEN-569492-CS-CQS",
-      "bid_description": "Recrutement d'un consultant pour la mise en œuvre du volet communication participative de l'engagement citoyen",
-      "procurement_method": "Consultant Qualification  Selection",
-      "procurement_group": "CS",
-      "summary": "REPUBLIQUE DU NIGER Fraternit&eacute; &ndash; Travail &ndash; Progr&egrave;s __________ MINISTERE DE l&rsquo;ENVIRONNEMENT, DE l&rsquo;HYDRAULIQUE ET DE L&rsquo;ASSAINISSEMENT __________ PROJET DE PLATEFORME INTEGREE POUR LA SECURITE DE L&rsquo;EAU AU NIGER (PISEN) __________ UNITE DE GESTION DU PROJET AVIS A MANIFESTATION D&#39;INTERET N&deg;006/MEHA/PISEN/2026 RELATIF AU RECRUTEMENT D&rsquo;UN CONSULTANT (FIRME) POUR LA MISE EN &OElig;UVRE DU PLAN DE COMMUNICATION PARTICIPATIVE . N&deg; de Cr&",
-      "source": "World Bank",
-      "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484847",
-      "_source_label": "World Bank",
-      "notice_type_normalized": "관심표명(EOI)",
-      "consortium_signal": false,
-      "traffic_survey_signal": false,
-      "first_seen": "2026-12-03"
-    },
-    {
       "id": "wb-OP00484870",
       "notice_type": "Request for Expression of Interest",
       "notice_date": "01-Dec-2026",
@@ -1179,27 +1116,6 @@
       "first_seen": "2026-11-25"
     },
     {
-      "id": "wb-OP00479310",
-      "notice_type": "Request for Expression of Interest",
-      "notice_date": "22-Nov-2026",
-      "submission_date": "2026-12-21T00:00:00Z",
-      "country": "Bangladesh",
-      "project_id": "P178077",
-      "project_name": "Economic Acceleration and Resilience for NEET (EARN)",
-      "bid_reference_no": "S-46",
-      "bid_description": "Selection of Online Training Service Provider for EARN Project",
-      "procurement_method": "Quality Based Selection",
-      "procurement_group": "CS",
-      "summary": "Government of the People&rsquo;s Republic of Bangladesh Department of Youth Development Office of the Project Director Economic Acceleration and Resilience for NEET (EARN) Project National Sports Council Tower (Level-19), 62/3 Purana Paltan, Dhaka-1000 www.earndyd.gov.bd Issue no. 34.01.0000.046.48.136.26&hellip;.. Date: &hellip;&hellip;.. November 2026 Request for Expressions of Interest (REOI) Consulting services firm selection COUNTRY: Bangladesh NAME OF PROJECT: Economic Acceleration and Res",
-      "source": "World Bank",
-      "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00479310",
-      "_source_label": "World Bank",
-      "notice_type_normalized": "관심표명(EOI)",
-      "consortium_signal": false,
-      "traffic_survey_signal": false,
-      "first_seen": "2026-11-24"
-    },
-    {
       "id": "wb-OP00482716",
       "notice_type": "Request for Expression of Interest",
       "notice_date": "20-Nov-2026",
@@ -1219,6 +1135,26 @@
       "consortium_signal": false,
       "traffic_survey_signal": false,
       "first_seen": "2026-11-22"
+    },
+    {
+      "id": "icak-503798",
+      "notice_type": "입찰공고",
+      "notice_date": "2026-12-21 00:00:00",
+      "submission_date": "2099-12-31 23:59:00",
+      "country": "Algeria",
+      "project_id": "",
+      "project_name": "[주알제리대한민국대사관] 알제리 입찰정보 안내",
+      "bid_reference_no": "",
+      "bid_description": "",
+      "procurement_method": "",
+      "summary": "주알제리대한민국대사관에서 수령한 주요입찰정보 공유 드립니다. ㅇ프로젝트 1: Carrying out Feasibility Studies - 발주형태: 용역 - 발주처: ASMIDAL EPE spa - 주요내용: 화학암모니아 유닛 개조 타당성 조사 - 입찰마감일: '27.3.25 ㅇ프로젝트 2: Carrying out FEED Study - 발주형태: 용역 - 발주처: SONATRACH - 주요내용: 이산화탄소 자원화설비 설비 FEED 용역 - 입찰마감일: '27.1.18 ㅇ프로젝트 3: Realization of Hydrocarbon Well's Drilling Operations - 발주형태: 공사 - 발주처: SONATRACH - 주요내용: 유정굴착 운영 - 입찰마감일: '27.1.19 ㅇ프로젝트 4: Provision of Various Services - 발주형태: 공사 - 발주처: SONATRACH - 주요내용: 플래어가스회수장비 설치 공사 - 입찰마감일: '27.2.14 ",
+      "source": "해외건설협회(ICAK)",
+      "source_url": "https://www.icak.or.kr/board/bidPblancList",
+      "_source_label": "해외건설협회(ICAK)",
+      "notice_type_normalized": "입찰공고",
+      "consortium_signal": false,
+      "traffic_survey_signal": false,
+      "first_seen": "2026-12-22"
     },
     {
       "id": "icak-503771",
@@ -2061,6 +1997,46 @@
       "first_seen": "2026-08-18"
     },
     {
+      "id": "kind-11642",
+      "notice_type": "입찰공고 26-049호",
+      "notice_date": "2026-12-22",
+      "submission_date": "",
+      "country": "Jordan",
+      "project_id": "11642",
+      "project_name": "[입찰공고 26-049호] 26/27년 KSP 요르단 그린 디지털 경제 전환 전략",
+      "bid_reference_no": "",
+      "bid_description": "",
+      "procurement_method": "",
+      "summary": "",
+      "source": "KIND",
+      "source_url": "https://www.kindkorea.or.kr/pages/72?id=11642&menuMode=READ&q=",
+      "_source_label": "KIND",
+      "notice_type_normalized": "입찰공고",
+      "consortium_signal": false,
+      "traffic_survey_signal": false,
+      "first_seen": "2026-12-22"
+    },
+    {
+      "id": "kind-11641",
+      "notice_type": "입찰공고 26-048호",
+      "notice_date": "2026-12-22",
+      "submission_date": "",
+      "country": "Uzbekistan",
+      "project_id": "11641",
+      "project_name": "[입찰공고 26-048호] 26/27년 KSP 우즈베키스탄 타슈켄트 교통안전 개선 전략 수립",
+      "bid_reference_no": "",
+      "bid_description": "",
+      "procurement_method": "",
+      "summary": "",
+      "source": "KIND",
+      "source_url": "https://www.kindkorea.or.kr/pages/72?id=11641&menuMode=READ&q=",
+      "_source_label": "KIND",
+      "notice_type_normalized": "입찰공고",
+      "consortium_signal": false,
+      "traffic_survey_signal": false,
+      "first_seen": "2026-12-22"
+    },
+    {
       "id": "kind-11634",
       "notice_type": "사전규격 공개",
       "notice_date": "2026-12-17",
@@ -2139,46 +2115,6 @@
       "consortium_signal": false,
       "traffic_survey_signal": false,
       "first_seen": "2026-12-08"
-    },
-    {
-      "id": "kind-11602",
-      "notice_type": "입찰공고 26-043호",
-      "notice_date": "2026-11-30",
-      "submission_date": "",
-      "country": "",
-      "project_id": "11602",
-      "project_name": "[입찰공고 26-043호] 26/27년 KSP 호주 빅토리아-한국 재생연료 정책 자문",
-      "bid_reference_no": "",
-      "bid_description": "",
-      "procurement_method": "",
-      "summary": "",
-      "source": "KIND",
-      "source_url": "https://www.kindkorea.or.kr/pages/72?id=11602&menuMode=READ&q=",
-      "_source_label": "KIND",
-      "notice_type_normalized": "입찰공고",
-      "consortium_signal": false,
-      "traffic_survey_signal": false,
-      "first_seen": "2026-12-01"
-    },
-    {
-      "id": "kind-11601",
-      "notice_type": "입찰공고 26-042호",
-      "notice_date": "2026-11-30",
-      "submission_date": "",
-      "country": "",
-      "project_id": "11601",
-      "project_name": "[입찰공고 26-042호] 2027년 KIND 종합 홍보 대행 용역",
-      "bid_reference_no": "",
-      "bid_description": "",
-      "procurement_method": "",
-      "summary": "",
-      "source": "KIND",
-      "source_url": "https://www.kindkorea.or.kr/pages/72?id=11601&menuMode=READ&q=",
-      "_source_label": "KIND",
-      "notice_type_normalized": "입찰공고",
-      "consortium_signal": false,
-      "traffic_survey_signal": false,
-      "first_seen": "2026-12-01"
     }
   ]
 }
