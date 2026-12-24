@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-23T01:21:13.959005+00:00",
-  "today_kst": "2026-12-23",
+  "generated_at": "2026-12-24T01:24:59.529442+00:00",
+  "today_kst": "2026-12-24",
   "sources": [
-    "World Bank 454건",
+    "World Bank 414건",
     "한국건설엔지니어링협회 0건",
     "ADB 0건",
     "나라장터(G2B) 0건",
     "해외건설협회(ICAK) 4건",
-    "EIB 200건",
+    "EIB 42건",
     "KIND 10건",
-    "AIIB 7건"
+    "AIIB 5건"
   ],
   "source_status": {
     "World Bank": {
-      "last_success": "2026-12-23",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     "한국건설엔지니어링협회": {
       "last_success": "2026-09-25",
-      "consecutive_failures": 89
+      "consecutive_failures": 90
     },
     "ADB": {
       "last_success": "알 수 없음",
-      "consecutive_failures": 251
+      "consecutive_failures": 252
     },
     "나라장터(G2B)": {
       "last_success": "2026-12-20",
-      "consecutive_failures": 3
+      "consecutive_failures": 4
     },
     "해외건설협회(ICAK)": {
-      "last_success": "2026-12-23",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     "EIB": {
@@ -37,16 +37,16 @@
       "consecutive_failures": 0
     },
     "KIND": {
-      "last_success": "2026-12-23",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     "AIIB": {
-      "last_success": "2026-12-23",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     }
   },
-  "count": 92,
-  "new_today_count": 3,
+  "count": 84,
+  "new_today_count": 1,
   "notices": [
     {
       "id": "wb-OP00487932",
@@ -466,6 +466,27 @@
       "first_seen": "2026-12-12"
     },
     {
+      "id": "wb-OP00486748",
+      "notice_type": "Request for Expression of Interest",
+      "notice_date": "10-Dec-2026",
+      "submission_date": "2026-12-29T00:00:00Z",
+      "country": "Western and Central Africa",
+      "project_id": "P168386",
+      "project_name": "Lome-Ouagadougou-Niamey Economic Corridor",
+      "bid_reference_no": "BF-HYDROMET-530515-CS-CQS",
+      "bid_description": "Recrutement d’un consultant pour l’accompagnement du PCE-LON, suivi contrôle du déploiement du STI dans le cadre du PCE-LON",
+      "procurement_method": "Consultant Qualification  Selection",
+      "procurement_group": "CS",
+      "summary": "MINIST&Egrave;RE DE LA CONSTRUCTION DE LA PATRIE ----------- SECR&Eacute;TARIAT G&Eacute;N&Eacute;RAL ----------- DIRECTION DES MARCH&Eacute;S PUBLICS BURKINA FASO ----------- La Patrie ou la Mort, nous Vaincrons Ouagadougou, le ____________ AVIS &Agrave; MANIFESTATION D&#39;INT&Eacute;R&Ecirc;T N&deg;2026/______/MCP/SG/DMP/SMT-PI SERVICES DE CONSULTANTS &ndash; S&Eacute;LECTION D&#39;UN CABINET Pays Burkina Faso Nom du projet Projet R&eacute;gional de Corridor &Eacute;conomique Lom&eacute;-Ouag",
+      "source": "World Bank",
+      "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486748",
+      "_source_label": "World Bank",
+      "notice_type_normalized": "관심표명(EOI)",
+      "consortium_signal": false,
+      "traffic_survey_signal": false,
+      "first_seen": "2026-12-24"
+    },
+    {
       "id": "wb-OP00486797",
       "notice_type": "Request for Expression of Interest",
       "notice_date": "10-Dec-2026",
@@ -485,47 +506,6 @@
       "consortium_signal": false,
       "traffic_survey_signal": false,
       "first_seen": "2026-12-12"
-    },
-    {
-      "id": "aiib-https://www.aiib.org/en/projects/details/2026/_download/India/C6BCorrigendumNo2.zip",
-      "notice_type": "Procurement Notice",
-      "notice_date": "Dec 10, 2026",
-      "submission_date": "",
-      "country": "India",
-      "project_id": "",
-      "project_name": "Haryana Orbital Rail Corridor Part B Project",
-      "bid_reference_no": "",
-      "bid_description": "",
-      "procurement_method": "",
-      "summary": "",
-      "source": "AIIB",
-      "source_url": "https://www.aiib.org/en/projects/details/2026/_download/India/C6BCorrigendumNo2.zip",
-      "_source_label": "AIIB",
-      "notice_type_normalized": "기타",
-      "consortium_signal": false,
-      "traffic_survey_signal": false,
-      "first_seen": "2026-12-11"
-    },
-    {
-      "id": "wb-OP00486422",
-      "notice_type": "Request for Expression of Interest",
-      "notice_date": "09-Dec-2026",
-      "submission_date": "2026-12-23T00:00:00Z",
-      "country": "Benin",
-      "project_id": "P180579",
-      "project_name": "Grand Nokoué Sustainable Urban Mobility Project (GN-SUMP)",
-      "bid_reference_no": "BJ-SIRAT-576499-CS-CQS",
-      "bid_description": "Recrutement d’une agence de communication chargée de l’élaboration et de la mise en œuvre de la stratégie de communication du PMUD-GN",
-      "procurement_method": "Consultant Qualification  Selection",
-      "procurement_group": "CS",
-      "summary": "Avis &agrave; manifestation d&rsquo;int&eacute;r&ecirc;t Pays : R&eacute;publique du B&eacute;nin Projet : Projet de Mobilit&eacute; Urbaine Durable dans le Grand-Nokou&eacute; (PMUD-GN) Objet : Recrutement d&rsquo;une agence de communication charg&eacute;e de l&rsquo;&eacute;laboration et de la mise en &oelig;uvre de la strat&eacute;gie de communication du PMUD-GN R&eacute;f&eacute;rence PPM BM : BJ-SIRAT-576499-CS-CQS / R&eacute;f&eacute;rence SIGMAP : Avis N&deg; 33/2026/PRMP p.i./SIRAT/DP-AU",
-      "source": "World Bank",
-      "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486422",
-      "_source_label": "World Bank",
-      "notice_type_normalized": "관심표명(EOI)",
-      "consortium_signal": false,
-      "traffic_survey_signal": false,
-      "first_seen": "2026-12-11"
     },
     {
       "id": "wb-OP00486517",
@@ -612,48 +592,6 @@
       "first_seen": "2026-12-11"
     },
     {
-      "id": "wb-OP00486394",
-      "notice_type": "Request for Expression of Interest",
-      "notice_date": "08-Dec-2026",
-      "submission_date": "2026-12-23T00:00:00Z",
-      "country": "China",
-      "project_id": "P156397",
-      "project_name": "China HCFC Phaseout Project Stage II",
-      "bid_reference_no": "CS-14",
-      "bid_description": "Technical Support and Training Center under China’s HCFC Phase-out Management Plan（Stage II） for PU Foam Sector（Phase II）",
-      "procurement_method": "Consultant Qualification  Selection",
-      "procurement_group": "CS",
-      "summary": "II PU20267HCFCsHCFCsII 2027112 &ldquo;&rdquo;CQS 1.PUHCFC-141b, 2.PU 3.PU 201111.9 2026122317 5715 100035 01082200510 xiao.suizi@fecomee.org.cn 09:00- 17:00 01082268906 5912 100035 01082200510 : zou.yutian@fecomee.org.cn; 2026129",
-      "source": "World Bank",
-      "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486394",
-      "_source_label": "World Bank",
-      "notice_type_normalized": "관심표명(EOI)",
-      "consortium_signal": false,
-      "traffic_survey_signal": false,
-      "first_seen": "2026-12-11"
-    },
-    {
-      "id": "wb-OP00486329",
-      "notice_type": "Request for Expression of Interest",
-      "notice_date": "08-Dec-2026",
-      "submission_date": "2026-12-23T00:00:00Z",
-      "country": "Niger",
-      "project_id": "P167543",
-      "project_name": "Niger: Smart Villages for rural growth and digital inclusion",
-      "bid_reference_no": "NE-PCU-SV-579268-CS-CQS",
-      "bid_description": "Recrutement d’un cabinet charge de l’élaboration de la stratégie nationale de la protection des infrastructures critiques numériques 2027-2031 et son plan d’action",
-      "procurement_method": "Consultant Qualification  Selection",
-      "procurement_group": "CS",
-      "summary": "REPUBLIQUE DU NIGER AGENCE NATIONALE POUR LA SOCIETE DE L&rsquo;INFORMATION (ANSI) PROJET VILLAGES INTELLIGENTS POUR LA CROISSANCE RURALE ET L&rsquo;INCLUSION NUMERIQUE (PVI) Avis &agrave; Manifestation d&rsquo;Int&eacute;r&ecirc;t Recrutement d &rsquo;un cabinet charge de l&rsquo; &eacute;laboration de la strat&eacute;gie nationale de la protection des infrastructures critiques num&eacute;riques 2027-2031 et son plan d&rsquo;action . No de Cr&eacute;dit : N&deg;6688-NE No. de r&eacute;f&eacute;",
-      "source": "World Bank",
-      "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486329",
-      "_source_label": "World Bank",
-      "notice_type_normalized": "관심표명(EOI)",
-      "consortium_signal": false,
-      "traffic_survey_signal": false,
-      "first_seen": "2026-12-10"
-    },
-    {
       "id": "wb-OP00486031",
       "notice_type": "Request for Expression of Interest",
       "notice_date": "08-Dec-2026",
@@ -673,27 +611,6 @@
       "consortium_signal": false,
       "traffic_survey_signal": false,
       "first_seen": "2026-12-10"
-    },
-    {
-      "id": "wb-OP00485810",
-      "notice_type": "Request for Expression of Interest",
-      "notice_date": "05-Dec-2026",
-      "submission_date": "2026-12-23T00:00:00Z",
-      "country": "Ethiopia",
-      "project_id": "P180076",
-      "project_name": "Lowlands Livelihood Resilience Project, Phase Two (LLRP II)",
-      "bid_reference_no": "ET-SWE-RPCU-576459-CS-QCBS",
-      "bid_description": "Consultancy Service for Construction Supervision for Construction of   Jamu-Kudum-Darja-Shasha gravel  road [31 Km] in Meanit Shasha  ,  Tum-Haro gravel road [17 Km] and Tum medium span bridge (20m span) in Maji   &  Gara medium span bridge (16m) in Goba",
-      "procurement_method": "Quality And Cost-Based Selection",
-      "procurement_group": "CS",
-      "summary": "REQUEST FOR EXPRESSIONS OF INTEREST (CONSULTING SERVICES &ndash; FIRMS SELECTION) Country: ETHIOPIA Project: LOWLANDS LIVILIHOOD RESILENCE PROJECT PHAE II (LLRP II) Loan No./Credit No./ Grant No.: 75190 Assignment Title: Consultancy Service for Construction Supervision for Construction of Jamu-Kudum-Darja-Shasha gravel road [31 Km] in Meanit Shasha woreda , Tum-Haro gravel road [17 Km] and Tum medium span bridge (20m span) in Maji woreda &amp; Gara medium span bridge (16m) in Goba woreda Referen",
-      "source": "World Bank",
-      "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485810",
-      "_source_label": "World Bank",
-      "notice_type_normalized": "관심표명(EOI)",
-      "consortium_signal": false,
-      "traffic_survey_signal": false,
-      "first_seen": "2026-12-07"
     },
     {
       "id": "wb-OP00485803",
@@ -759,48 +676,6 @@
       "first_seen": "2026-11-19"
     },
     {
-      "id": "wb-OP00485230",
-      "notice_type": "Request for Expression of Interest",
-      "notice_date": "02-Dec-2026",
-      "submission_date": "2026-12-23T00:00:00Z",
-      "country": "Burundi",
-      "project_id": "P177146",
-      "project_name": "Urban Resilience Emergency Project",
-      "bid_reference_no": "BI-MIELS-PIU-578971-CS-CQS",
-      "bid_description": "RECRUTEMENT  D'UN CABINET DE SURVEILLANCE DES TRAVAUX  DE PROTECTION DE LA STEP   BUTERERE  ET TRAVAUX DE RESTAURATION DE  LA RIVIERE  GASENYI ( 2 lots )",
-      "procurement_method": "Consultant Qualification  Selection",
-      "procurement_group": "CS",
-      "summary": "REPUBLIQUE DU BURUNDI MINISTERE DES INFRASTRUCTURES, DES LOGEMENTS SOCIAUX, DES TRANSPORTS ET DE L&rsquo;EQUIPEMENT PROJET D&rsquo;URGENCE SUR LA RESILIENCE URBAINE APPEL A MANIFESTATION D&#39;INTERETS (SERVICES DE CONSULTANTS : SELECTION DE FIRMES/CABINETS) Pays : R&eacute;publique du Burundi Nom du Projet : Projet d&rsquo;Urgence sur la R&eacute;silience Urbaine (PRU) Num&eacute;ro de Don : IDA N&ordm; E3520 N&deg; du projet : P177146 Titre de la mission RECRUTEMENT D&rsquo;UN BUREAU (FIRME) C",
-      "source": "World Bank",
-      "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485230",
-      "_source_label": "World Bank",
-      "notice_type_normalized": "관심표명(EOI)",
-      "consortium_signal": false,
-      "traffic_survey_signal": false,
-      "first_seen": "2026-12-17"
-    },
-    {
-      "id": "wb-OP00485235",
-      "notice_type": "Request for Expression of Interest",
-      "notice_date": "02-Dec-2026",
-      "submission_date": "2026-12-23T00:00:00Z",
-      "country": "Burundi",
-      "project_id": "P177146",
-      "project_name": "Urban Resilience Emergency Project",
-      "bid_reference_no": "BI-MIELS-PIU-578970-CS-CQS",
-      "bid_description": "RECRUTEMENT D'UN CABINET DE SURVEILLANCE DES TRAVAUX DE RESTAURATION DES BASSINS VERSANTS AMONT NTAHANGWA ET GASENYI ( 2 lots)",
-      "procurement_method": "Consultant Qualification  Selection",
-      "procurement_group": "CS",
-      "summary": "REPUBLIQUE DU BURUNDI MINISTERE DES INFRASTRUCTURES, DES LOGEMENTS SOCIAUX, DES TRANSPORTS ET DE L&rsquo;EQUIPEMENT PROJET D&rsquo;URGENCE SUR LA RESILIENCE URBAINE APPEL A MANIFESTATION D&#39;INTERETS (SERVICES DE CONSULTANTS : SELECTION DE FIRMES/CABINETS) Pays : R&eacute;publique du Burundi Nom du Projet : Projet d&rsquo;Urgence sur la R&eacute;silience Urbaine (PRU) Num&eacute;ro de Don : IDA N&ordm; E3520 N&deg; du projet : P177146 Titre de la mission RECRUTEMENT D&rsquo;UN BUREAU (FIRME) C",
-      "source": "World Bank",
-      "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485235",
-      "_source_label": "World Bank",
-      "notice_type_normalized": "관심표명(EOI)",
-      "consortium_signal": false,
-      "traffic_survey_signal": false,
-      "first_seen": "2026-12-04"
-    },
-    {
       "id": "wb-OP00485162",
       "notice_type": "Request for Expression of Interest",
       "notice_date": "02-Dec-2026",
@@ -841,48 +716,6 @@
       "consortium_signal": false,
       "traffic_survey_signal": false,
       "first_seen": "2026-12-04"
-    },
-    {
-      "id": "wb-OP00484870",
-      "notice_type": "Request for Expression of Interest",
-      "notice_date": "01-Dec-2026",
-      "submission_date": "2026-12-23T00:00:00Z",
-      "country": "Serbia",
-      "project_id": "P174251",
-      "project_name": "Serbia Local Infrastructure and Institutional Development Project",
-      "bid_reference_no": "SER-LIID-QCBS-CS-26-59",
-      "bid_description": "Technical Assistance for Improving Local Infrastructure Financing and Public Financial Management",
-      "procurement_method": "Quality And Cost-Based Selection",
-      "procurement_group": "CS",
-      "summary": "REQUEST FOR EXPRESSIONS OF INTEREST CONSULTING SERVICES &ndash; FIRMS SELECTION Republic of Serbia Local Infrastructure and Institutional Development Project (LIID) Project ID No. P174251 Assignment Title: TECHNICAL ASSISTANCE FOR IMPROVING LOCAL INFRASTRUCTURE FINANCING AND PUBLIC FINANCIAL MANAGEMENT Reference No. SER-LIID-QCBS-CS-26-59 The Republic of Serbia has received financing in the amount of US$ 300 million from the International Bank for Reconstruction and Development (IBRD) and the Ag",
-      "source": "World Bank",
-      "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484870",
-      "_source_label": "World Bank",
-      "notice_type_normalized": "관심표명(EOI)",
-      "consortium_signal": false,
-      "traffic_survey_signal": false,
-      "first_seen": "2026-12-03"
-    },
-    {
-      "id": "wb-OP00481762",
-      "notice_type": "Request for Expression of Interest",
-      "notice_date": "24-Nov-2026",
-      "submission_date": "2026-12-23T00:00:00Z",
-      "country": "Central Africa",
-      "project_id": "P175235",
-      "project_name": "Central Africa Regional Waterways Project",
-      "bid_reference_no": "PRACAC - 50/SC/SFQC/25",
-      "bid_description": "Formation Hydrographes GIE-SCEVN - Recrutement d'une Institution pour la formation de 40 jeunes au métier d'Hydrographe pour le compte du GIE - SCEVN.",
-      "procurement_method": "Quality And Cost-Based Selection",
-      "procurement_group": "CS",
-      "summary": "MINISTERE DE L&rsquo;EQUIPEMENT ET DES TRAVAUX PUBLICS ------------------ Direction de Cabinet ------------ Coordination du Projet R&eacute;gional d&rsquo;Am&eacute;lioration des Corridors des Transports Routier et Fluvial en Afrique Centrale ---------------- N&deg;_______/26/METP/DIRCAB/UGP-PRACAC.- REPUBLIQUE CENTRAFRICAINE Unit&eacute; &ndash; Dignit&eacute; &ndash; Travail -------------- Bangui, le SOLLICITATION DE MANIFESTATIONS D&rsquo;INTERET SELECTION DE CONSULTANTS PAR LES EMPRUNTEURS D",
-      "source": "World Bank",
-      "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00481762",
-      "_source_label": "World Bank",
-      "notice_type_normalized": "관심표명(EOI)",
-      "consortium_signal": false,
-      "traffic_survey_signal": false,
-      "first_seen": "2026-11-26"
     },
     {
       "id": "wb-OP00481486",
